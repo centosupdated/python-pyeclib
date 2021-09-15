@@ -5,7 +5,9 @@ Summary:        Python interface to erasure codes
 
 License:        BSD
 URL:            https://github.com/openstack/pyeclib
-Source0:        https://tarballs.opendev.org/openstack/pyeclib/pyeclib-1.6.0.tar.gz
+# We pull the tag using git CLI. Save the current command for Source0 below.
+#  git archive -o ../pyeclib-1.6.0.tar.gz --prefix=pyeclib-1.6.0/ 1.6.0
+Source0:        pyeclib-%{version}.tar.gz
 
 BuildRequires:  python3-devel
 BuildRequires:  python3-setuptools
